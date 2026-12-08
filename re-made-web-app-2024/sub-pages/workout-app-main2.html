@@ -1,0 +1,107 @@
+<!--workout-app-main.html
+    by Nathan Pelletier
+    started July 26 2024
+    
+    This app is a re-creation of an app I previously made over 2 weeks for a client.
+    In 2020 myself and Oscar were working for the Camrose Fitness Center.
+    We designed an app to welcome the user, introduce a user to the machines present
+      based on images. 
+    Each machine page included a picture of the machine, a video on how to use it and a further discription.
+    Finally we included a link with google map data to show users how to get to the gym.
+    
+    Said original app is lost to time. All that remains are the assets I created for the endevor.
+    
+    This file will:
+      show a image button to each of the facilities machines
+        each should lead to a different machine page
+        each button should have an appropriate background picture
+      include a link to the map page
+        both at bottom in link that says directions (or maybe map icon)
+        and at top on logo-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Camrose Fitness Center workout assitant</title>
+    <link rel="stylesheet" href="../../../bootstrap-3.2.0-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="workout-app-main.css"/>
+    <script type="text/javascript" src="workout-app-main2.js"></script>
+</head>
+<body>
+  <header class="center">
+    <div>
+    <!--Back button-->
+    <a href="workout-app-main.html" id="back-button">
+      <span class="glyphicon glyphicon-arrow-left "></span>
+    </a>
+    <!--Logo-->
+    <a href="workout-app-map.html" id="title-image">
+      <img src="../assets/logo2.png" ></a>
+    </div>
+    <p class="center">Select your machine:</p>
+  </header>
+  <main>
+    <!--machine buttons-->
+    <a href="workout-app-machine.html?machine=bicept_curl" 
+    class="machine arms">
+      <img src="../assets/Fitness buttons/bicepcurl.png">
+      <p>Bicept Curl</p></a>
+    <a href="workout-app-machine.html?machine=tricept_extension" 
+    class="machine arms shoulders">
+      <img src="../assets/Fitness buttons/Triceps Extension 3.png">
+      <p>Tricept Extension</p></a>
+    <a href="workout-app-machine.html?machine=lat_pulldown" 
+    class="machine back chest">
+      <img src="../assets/Fitness buttons/latpulldown.png">
+      <p>Lat Pulldown</p></a>
+    <a href="workout-app-machine.html?machine=seated_row" 
+    class="machine back">
+      <img src="../assets/Fitness buttons/seatedrow.png">
+      <p>Seated Row</p></a>
+    <a href="workout-app-machine.html?machine=rotary_shoulder" 
+      class="machine shoulders">
+      <img src="../assets/Fitness buttons/rotaryshoulder.png">
+      <p>Rotary Shoulder</p></a>
+    <a href="workout-app-machine.html?machine=pec_fly" 
+      class="machine chest shoulders back">
+      <img src="../assets/Fitness buttons/pecflyreardelt.png">
+      <p>Pec Fly/Rear Delt</p></a>
+    <a href="workout-app-machine.html?machine=rotary_chest" 
+      class="machine chest shoulders arms">
+      <img src="../assets/Fitness buttons/rotarychest.png">
+      <p>Rotary Chest</p></a>
+    <a href="workout-app-machine.html?machine=inner_thigh" 
+      class="machine hips">
+      <img src="../assets/Fitness buttons/innerthigh.png">
+      <p>Inner Thigh</p></a>
+    <a href="workout-app-machine.html?machine=outer_thigh" 
+      class="machine hips">
+      <img src="../assets/Fitness buttons/outerthigh.png">
+      <p>Outer Thigh</p></a>
+    <a href="workout-app-machine.html?machine=calf_raise" 
+      class="machine legs">
+      <img src="../assets/Fitness buttons/calfraise.png">
+      <p>Calf Raise</p></a>
+    <a href="workout-app-machine.html?machine=glute_press" 
+      class="machine legs">
+      <img src="../assets/Fitness buttons/glutepress.png">
+      <p>Glute Press</p></a>
+    <a href="workout-app-machine.html?machine=leg_extension" 
+      class="machine legs">
+      <img src="../assets/Fitness buttons/legextension.png">
+      <p>Leg Extension</p></a>
+    <a href="workout-app-machine.html?machine=leg_press" 
+      class="machine legs">
+      <img src="../assets/Fitness buttons/legpress.png">
+      <p>Leg Press</p></a>
+    <a href="workout-app-machine.html?machine=leg_curl" 
+      class="machine legs">
+      <img src="../assets/Fitness buttons/legcurl.png">
+      <p>Leg Curl</p></a>
+  </main>
+  <footer>
+    <a href="workout-app-map.html" id="title-image">
+      <p class="center">Directions</p></a>
+  </footer>
+</body>
